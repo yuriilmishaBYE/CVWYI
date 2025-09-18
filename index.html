@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WIDYAN YURI ILMISHA, S.Si — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f3f6f8;
+      --card:#ffffff;
+      --accent:#0a66c2; /* LinkedIn-like blue */
+      --muted:#6b7280;
+      --glass: rgba(10,102,194,0.08);
+      --shadow: 0 6px 18px rgba(12,24,48,0.08);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eef3f7);padding:32px;color:#07203a}
+    .container{max-width:960px;margin:0 auto;display:grid;grid-template-columns:320px 1fr;gap:20px}
+    .sidebar{background:var(--card);border-radius:12px;padding:20px;box-shadow:var(--shadow);position:relative}
+    .profile-pic{width:120px;height:120px;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,var(--accent),#3aa0ff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px}
+    .name{font-size:18px;font-weight:800;margin-top:12px}
+    .sub{color:var(--muted);font-size:13px;margin-top:4px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);color:var(--accent);font-weight:600;font-size:13px;margin-top:12px}
+    .section{margin-top:18px}
+    .section h3{margin:0 0 8px 0;font-size:13px;color:var(--muted);letter-spacing:0.6px}
+    .muted{color:var(--muted);font-size:14px}
+    .contact{display:grid;gap:8px;font-size:14px}
+    a.link-btn{display:inline-block;margin-top:10px;text-decoration:none;padding:8px 12px;border-radius:8px;background:var(--accent);color:white;font-weight:600}
+
+    .main{background:var(--card);border-radius:12px;padding:22px;box-shadow:var(--shadow)}
+    .headline{display:flex;justify-content:space-between;align-items:flex-start}
+    .headline .title{font-size:20px;font-weight:800}
+    .headline .location{color:var(--muted);font-weight:600}
+    .summary{margin-top:14px;color:#0f1724;line-height:1.5}
+    .experience{margin-top:18px}
+    .job{padding:14px;border-radius:10px;border:1px solid #eef4fb;margin-bottom:12px;background:linear-gradient(180deg,rgba(10,102,194,0.02),transparent)}
+    .job .row{display:flex;justify-content:space-between;align-items:center}
+    .job .company{font-weight:700}
+    .job .period{color:var(--muted);font-size:13px}
+    .edu{margin-top:8px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr;padding:0 12px}
+      .sidebar{order:2}
+      .main{order:1}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div style="display:flex;gap:16px;align-items:center">
+        <div class="profile-pic" id="profileInitial">WY</div>
+        <div>
+          <div class="name">WIDYAN YURI ILMISHA, S.Si</div>
+          <div class="sub">Analis Prasarana & Sarana Pertanian</div>
+          <div class="pill">Sapporo, 21 Nov 1997</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Kontak</h3>
+        <div class="contact">
+          <div class="muted">Email: <strong>widyan.yuri.ilmisha@gmail.com</strong></div>
+          <div class="muted">Telepon: <strong>+6281517376760</strong></div>
+          <div class="muted">Lokasi: <strong>Indonesia</strong></div>
+          <a class="link-btn" href="https://www.linkedin.com/in/widyan-yuri-ilmisha/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Pendidikan</h3>
+        <div class="muted">D3 Analisis Kimia — IPB</div>
+        <div style="height:8px"></div>
+        <div class="muted">S1 Kimia — Universitas Negeri Malang</div>
+      </div>
+
+      <div class="section">
+        <h3>Keahlian</h3>
+        <div class="muted">Analisis warna • Pengujian kualitas • Spektrofotometri • Microsoft Excel • Problem solving</div>
+      </div>
+
+    </aside>
+
+    <main class="main">
+      <div class="headline">
+        <div>
+          <div class="title">WIDYAN YURI ILMISHA, S.Si</div>
+          <div class="sub">Analis Prasarana dan Sarana Pertanian | Colorist | Asisten Dosen - lulusan Kimia</div>
+        </div>
+        <div class="location">Sapporo • 21 Nov 1997</div>
+      </div>
+
+      <div class="summary">
+        <strong>Ringkasan</strong>
+        <p>Saya seorang lulusan S1 Kimia dengan pengalaman bekerja di laboratorium kualitas warna (colorist) dan analisis. Berpengalaman dalam kegiatan akademis sebagai asisten dosen serta magang di lembaga penelitian. Saat ini bekerja sebagai Analis Prasarana dan Sarana Pertanian. Memiliki kemampuan analitis yang kuat, teliti, dan mampu bekerja dalam tim maupun mandiri.</p>
+      </div>
+
+      <section class="experience">
+        <h3 style="margin-top:6px;color:var(--muted)">Riwayat Kerja</h3>
+
+        <div class="job">
+          <div class="row">
+            <div>
+              <div class="company">Analis Prasarana dan Sarana Pertanian — BRMP Tanah dan Pupuk</div>
+              <div class="muted">Tugas: pengelolaan prasarana, analisis data, pemantauan kualitas</div>
+            </div>
+            <div class="period">2025 - sekarang</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="row">
+            <div>
+              <div class="company">Colorist — PT Capsugel Indonesia</div>
+              <div class="muted">Tugas: kontrol warna kapsul, kalibrasi alat, dokumentasi kualitas</div>
+            </div>
+            <div class="period">2022 - 2025</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="row">
+            <div>
+              <div class="company">Asisten Dosen — Institut Pertanian Bogor (IPB)</div>
+              <div class="muted">Tugas: membantu praktikum, menyusun materi, membimbing mahasiswa</div>
+            </div>
+            <div class="period">2019 - 2022</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="row">
+            <div>
+              <div class="company">Magang — Balai Penelitian Tanaman Rempah dan Obat</div>
+              <div class="muted">Kegiatan magang penelitian laboratorium</div>
+            </div>
+            <div class="period">2019</div>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="section edu">
+        <h3>Pendidikan (detail)</h3>
+        <div class="muted"><strong>D3 Analisis Kimia</strong> — Institut Pertanian Bogor (IPB)</div>
+        <div style="height:6px"></div>
+        <div class="muted"><strong>S1 Kimia</strong> — Universitas Negeri Malang</div>
+      </section>
+
+      <section class="section">
+        <h3>Tambahan</h3>
+        <ul style="margin:8px 0 0 18px;color:#0f1724">
+          <li>Bahasa: Indonesia (aktif), Inggris (Advanced)</li>
+          <li>Perangkat: Spektrofotometer, alat pengukuran warna, MS Excel</li>
+          <li>Preferensi kerja: kolaboratif, berorientasi detail</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Simple script to replace initials with uploaded photo if user wants to add later -->
+  <script>
+    // If you want to dynamically change data, you can set values here or load from JSON
+    // Example: document.getElementById('profileInitial').textContent = 'WY';
+  </script>
+</body>
+</html>
